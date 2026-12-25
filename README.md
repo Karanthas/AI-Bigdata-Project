@@ -4,6 +4,8 @@
 
 分析比较随机排序、距离规则、Logistic Regression 和 XGBoost。主要结果来自 2022 年 10 月 23–24 日的时间外测试；三折滚动回测补充检验 10 月 22–24 日逐日向前预测的稳定性。完整方法、图表和逐单诊断见 [Notebook](notebooks/food_delivery_analysis.ipynb)，演示制作说明见 [Presentation_Handoff.md](notebooks/Presentation_Handoff.md)。当前成果是历史数据上的预测研究，尚未验证预警干预能否减少晚到，也未包含可交互的 Dashboard 应用。
 
+[模型比较附录](notebooks/appendix_rf_lightgbm.ipynb)在主实验和三折滚动回测中比较 Random Forest、LightGBM 与 XGBoost。附录展示 10% 目标监控率下的逐日与汇总结果，并对比 5%、10%、20% 三档的表现。安装项目依赖后可独立运行。
+
 ## 1. 数据来源与使用范围
 
 ### 官方来源
@@ -49,6 +51,7 @@ ai-bigdata-project/
 │       ├── *.pdf
 │       └── *.csv / *.zip                     # 本地原始数据，Git 忽略
 ├── notebooks/
+│   ├── appendix_rf_lightgbm.ipynb
 │   ├── food_delivery_analysis.ipynb
 │   └── Presentation_Handoff.md
 └── results/
